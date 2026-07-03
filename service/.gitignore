@@ -1,0 +1,27 @@
+# Dependencies
+/node_modules
+
+# Build/package output
+/dist
+
+# Local environment
+.env*
+!.env.example
+
+# WhatsApp session/cache
+/.wwebjs_auth
+/.wwebjs_cache
+
+# Runtime state
+.bot_state.json
+.bot_state.json.tmp
+.bot_device_id
+
+# Installer/package manager caches
+/.npm-cache
+/.npm-tmp
+/.puppeteer-cache
+
+# Local OS noise
+Thumbs.db
+Desktop.ini
